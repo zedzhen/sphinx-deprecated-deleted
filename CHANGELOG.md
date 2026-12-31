@@ -1,6 +1,11 @@
 ## unreleased
 
-* Update gitversion_simple from ~=1.1 to ~=2.0
+* There are no changes yet
+
+## v1.2.0 (31.12.2026)
+
+* Update dependencies
+* fix changeset
 
 ## v1.1.0 (04.06.2026)
 
